@@ -210,7 +210,14 @@ python -m streamlit run app.py
 
 ## 🌐 Demonstração online
 
-Link da aplicação: em breve.
+[![Acessar aplicação](https://img.shields.io/badge/Acessar-DataPredict%20AI-brightgreen?style=for-the-badge&logo=streamlit)](https://datapredict-ai.streamlit.app)
+
+🔗 **Aplicação online:** https://datapredict-ai.streamlit.app
+
+Explore os dashboards interativos, modelos de Machine Learning,
+previsões de vendas e análises de arquivos CSV personalizados
+diretamente pelo navegador, sem necessidade de instalação.
+
 
 ## 📸 Demonstração do sistema
 
